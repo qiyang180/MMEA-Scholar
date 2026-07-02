@@ -1,0 +1,47 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors, operating systems, and local agent metadata
+.idea/
+.vscode/
+.agents/
+.codex/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# Temporary self-check artifacts
+.rag_lit_selfcheck_*/
+
+# Local research corpus and generated runtime data
+data/papers/*
+!data/papers/.gitkeep
+data/parsed/*
+!data/parsed/.gitkeep
+data/paper_cards/*
+!data/paper_cards/.gitkeep
+data/chroma/*
+!data/chroma/.gitkeep
+data/sessions/*
+!data/sessions/.gitkeep
+docs/
